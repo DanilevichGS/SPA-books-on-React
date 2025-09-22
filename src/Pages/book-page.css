@@ -1,0 +1,66 @@
+
+.book-obertka{
+  margin-top: 80px;
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  justify-content: space-around;
+  min-width: 1200px;
+  background-color: #fff;;
+}
+h2{
+  font-size: 40px;
+  margin-bottom: 0;
+}
+.book-page-dark{
+  background-color: #313131;
+}
+.left-content img{
+  width: 400px;
+}
+.book-obertka h4 {
+  color: #00000061;
+}
+.center-content{
+  max-width: 525px;
+} p{
+  font-size: 18px;
+}
+.book-full-description{
+  text-align: justify;
+}
+.book-information{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+} 
+.book-information h3{
+  margin-bottom: 0;
+}
+.book-information h4{
+  margin-bottom: 0;
+  min-width: 110px;
+}
+.book-information h5{
+  margin-bottom: 0;
+}
+.book-flex{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+.book-gener{
+  display: flex;
+}
+.right-content{
+  min-width: 140px;
+}
+.book-main-text{
+  margin-top: 30px;
+}
+
+.back{
+  cursor: pointer;
+  text-decoration-line: underline;
+  font-size: 20px;
+}

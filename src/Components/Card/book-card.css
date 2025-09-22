@@ -1,0 +1,91 @@
+.books-obertka{
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+  flex-wrap: nowrap;
+}
+.books-obertka h2 {
+  font-size: 24px;
+}
+.book-block{
+  display: flex;
+  gap: 40px;
+  max-width: 1500px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.book-card{
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;;
+  border-radius: 15px;
+}
+.book-card-dark{
+  background-color: #313131;
+}
+.book-img{
+  width: 250px;
+  height: 375px;
+  border-radius: 15px 15px 0 0;
+}
+.book-type{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 3px;
+  min-height: 131px;
+
+
+}button{
+  background-color: #fff;
+  color:#00483A;
+}
+
+.book-text{
+  padding: 15px 25px 10px 25px;
+}
+.discription{
+  display: flex;
+  justify-content: space-between;
+}
+.discription h3{
+  max-width: 140px;
+  min-height: 44px;
+}
+.book-description{
+  max-width: 200px;
+  padding-bottom: 10px;
+  font-size: 17px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  height: 30px;
+}
+.raiting{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.jus-con{
+  justify-content: space-between;
+}
+.ss{
+  max-width: 90px;
+}
+.max-width{
+    max-width: 200px
+}
+
+.search{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.flex{
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
